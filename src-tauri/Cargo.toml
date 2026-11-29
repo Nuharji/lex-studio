@@ -1,6 +1,6 @@
 [package]
 name = "lex-studio"
-version = "0.1.0"
+version = "0.1.1"
 description = "A small pop-up dictionary for translating: Latin, Ancient Greek, English, German, French, Spanish, Russian, Italian, Swedish and Japanese"
 edition = "2021"
 rust-version = "1.77"

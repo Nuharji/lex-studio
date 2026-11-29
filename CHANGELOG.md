@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 — 2026-11-30
+- Fixed: with many open tabs the right panel / dock no longer gets pushed out of the window (layouts with the panels beside the work area, e.g. Focus, Proton, Custom).
+
 ## 0.1.0 — 2026-11-25
 **First version** — Lex Studio, the pop-up dictionary of the Studio family (Pre-Alpha).
 - Ten languages in any pair: Latin, Ancient Greek, English, German, French, Spanish, Russian, Italian, Swedish, Japanese.
