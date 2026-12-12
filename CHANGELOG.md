@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+- New: **Knowunity** theme and layout (in the style of the Knowunity app: dark night blue, lilac accent, pill buttons);
+  the app logo follows the theme. The other layouts are now built differently in the windows of the other Studio apps
+  (menu bar at the bottom / as a sidebar / as a pill, tools below the work area …); this window keeps its compact form.
+
 ## 0.1.1 — 2026-11-30
 - Fixed: with many open tabs the right panel / dock no longer gets pushed out of the window (layouts with the panels beside the work area, e.g. Focus, Proton, Custom).
 

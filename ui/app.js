@@ -37,7 +37,7 @@ const langName = c => t('l.' + c);
 const posName = p => (I18N.en['pos.' + p] ? t('pos.' + p) : p) || t('pos.unknown');
 
 /* ================= Settings and state ================= */
-const THEMES = ['dark', 'light', 'github', 'github-dark', 'cli', 'cli-amber', 'cli-cyan', 'cli-magenta', 'cli-white', 'midnight', 'dusk', 'graphite', 'contrast', 'sand', 'rose', 'proton'];
+const THEMES = ['dark', 'light', 'github', 'github-dark', 'cli', 'cli-amber', 'cli-cyan', 'cli-magenta', 'cli-white', 'midnight', 'dusk', 'graphite', 'contrast', 'sand', 'rose', 'proton', 'knowunity'];
 const DEFAULT_KEY = 'CommandOrControl+Alt+Shift+W';
 const DEF = {lang: 'auto', theme: 'dark', from: 'la', to: 'de', hotkey: DEFAULT_KEY, atCursor: true, background: true, hideOnBlur: false,
   clipboard: true, suggest: true, translit: true, autoScript: true, pinned: false};
