@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+- Knowunity design: **its own app icon with Pavi**, the new mascot of the Studio AI (a round blue glow ball with big eyes,
+  a waving arm and a star on its antenna) on the lilac tile, with the app's letters as a white badge — in the Dock /
+  taskbar; in the window Pavi peeks out of the big logo tile (applogo.js, the same in every app).
+
 ## 0.2.0 — 2026-12-12
 - New: **Knowunity** theme and layout (in the style of the Knowunity app: dark night blue, lilac accent, pill buttons);
   the app logo follows the theme. The other layouts are now built differently in the windows of the other Studio apps
