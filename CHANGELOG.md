@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-12
 - New: **Knowunity** theme and layout (in the style of the Knowunity app: dark night blue, lilac accent, pill buttons);
   the app logo follows the theme. The other layouts are now built differently in the windows of the other Studio apps
   (menu bar at the bottom / as a sidebar / as a pill, tools below the work area …); this window keeps its compact form.
